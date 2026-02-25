@@ -2,6 +2,9 @@
   "name": "vite-node-starter",
   "version": "1.0.0",
   "license": "MIT",
+  "engines": {
+    "node": "18.x"
+  },
   "dependencies": {
     "chalk": "^5.2.0",
     "commander": "^10.0.0",
